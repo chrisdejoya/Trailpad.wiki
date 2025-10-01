@@ -31,6 +31,13 @@
 * Keyboard binding
 
 ## Editing
+* Move
+* Resize
+* Corner Radius
+* Edit text label and font
+* Edit color, background color, outline, shadow
+* Edit background image
+* Edit symbol
 * Hide selected
 * Unhide all
 * Snap to grid
