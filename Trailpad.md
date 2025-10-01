@@ -30,6 +30,13 @@
 * Outline - Width, color, style, offset
 * Keyboard binding
 
+## Modular Settings
+* Color - RGBA or Image, On/Off
+* Outline - RGBA, Width
+* Shadow - RGBA, Width, Spread, Offset
+* Corners - Locked, Individual, Radius
+* Text/Symbol - Color, text size, image (.png/.svg)
+
 ## Editing
 * Move
 * Resize
