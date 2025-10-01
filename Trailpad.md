@@ -55,3 +55,40 @@ Profiles
 * Toast
 * Help - Multi-language
 * Detect gamepad, notify disconnection
+
+## Layout Format
+* Body
+    * Font
+
+* Base
+    * Background image
+
+* Dpad
+    * Cross background
+    * Up/Down/Left/Right highlights
+
+* Trailpad
+    * Gate - Image
+    * Head - Image
+    * Button Input - On/Off
+    * Trail - Width, Trail Length, Color, Shape
+
+* Eightway
+    * Arrow - On/Off, Size
+    * Neutral - On/Off, Size  
+
+* Analog Sticks
+    * Head Image - On/Off, Size
+    * Base - Image
+    * Label
+    * Analog Movement On/Off
+
+* Buttons (A, B, X, Y, LB, RB, View, Menu, Up, Down, Left, Right)
+    * Background Image On/Off
+    * Label
+    * Symbol
+
+* Triggers
+    * Image Off/On
+    * Pressure Off/On
+    * Label
