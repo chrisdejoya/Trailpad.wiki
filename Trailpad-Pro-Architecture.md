@@ -4,6 +4,11 @@ general
   detects gamepads
   reads inputs
   sends inputs
+-mouse manager
+  left-click context
+  right-click context
+  drag context
+-keyboard manager
 
 scene
 -camera
@@ -11,10 +16,13 @@ scene
 -adjustments
 -bloom
 
+help
+-contents
+-languages
+
 user
--profile manager
--layout manager
--
+-profile data
+-scene
 
 ui
 -dock
